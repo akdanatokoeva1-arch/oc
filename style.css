@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Шапка */
+header {
+    background: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+header .logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Баннер */
+.hero {
+    height: 380px;
+    background: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    color: white;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin: 10px 0 20px 0;
+}
+
+.btn {
+    background: #003b70;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* 4 блока */
+.info-blocks {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+    background: #f4f4f4;
+}
+
+.info-blocks .block {
+    width: 22%;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.block a {
+    color: #003b70;
+    text-decoration: none;
+}
+
+/* Каталог */
+.catalog {
+    padding: 40px;
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.product {
+    width: 200px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
